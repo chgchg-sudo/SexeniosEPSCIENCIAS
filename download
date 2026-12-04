@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+# Los informes con datos no deben subirse al repositorio
+*.xlsx
+*.xls
+# Documentos generados (la plantilla se excluye de esta regla)
+*.docx
+!plantilla_sexenio_Ciencias_EPS_1.docx
