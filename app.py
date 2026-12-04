@@ -7,7 +7,7 @@ from generador_sexenios import generar_docx, plantilla_disponible
 st.set_page_config(page_title="Informe de sexenios", page_icon="📄", layout="centered")
 
 st.title("Generador de informe para evaluación de sexenios")
-st.caption("Biblioteca de Medicina · Universidad Autónoma de Madrid")
+st.caption("Biblioteca de la Universidad Autónoma de Madrid")
 
 st.markdown(
     "Sube el **informe 680** obtenido de iMarina, limpio y solo con las aportaciones "
@@ -22,6 +22,12 @@ with st.expander("Antes de subir el Excel"):
         "cumplimentarlos a mano en el Word.\n"
         "- Los datos que faltan en el Excel aparecen como **Sin información** en rojo."
     )
+
+st.error(
+    "**Protección de datos personales:** antes de subir el Excel, **elimina la columna "
+    "`OfficialIDs` (columna F)** del informe 680. No subas datos personales a la aplicación.",
+    icon="⚠️",
+)
 
 if not plantilla_disponible():
     st.warning("No se ha encontrado la plantilla Word; el documento se generará con estilos por defecto.")
